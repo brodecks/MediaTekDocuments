@@ -400,6 +400,7 @@ namespace MediaTekDocuments.view
             this.label132 = new System.Windows.Forms.Label();
             this.label133 = new System.Windows.Forms.Label();
             this.btnCommandesRevuesRecherche = new System.Windows.Forms.Button();
+            this.tabCD = new System.Windows.Forms.TabPage();
             this.tabOngletsApplication.SuspendLayout();
             this.tabLivres.SuspendLayout();
             this.grpLivresExemplairesModification.SuspendLayout();
@@ -464,6 +465,7 @@ namespace MediaTekDocuments.view
             this.tabOngletsApplication.Controls.Add(this.tabCommandesLivres);
             this.tabOngletsApplication.Controls.Add(this.tabCommandesDvd);
             this.tabOngletsApplication.Controls.Add(this.tabCommandesRevues);
+            this.tabOngletsApplication.Controls.Add(this.tabCD);
             this.tabOngletsApplication.Dock = System.Windows.Forms.DockStyle.Fill;
             this.tabOngletsApplication.ItemSize = new System.Drawing.Size(49, 18);
             this.tabOngletsApplication.Location = new System.Drawing.Point(0, 0);
@@ -4399,6 +4401,16 @@ namespace MediaTekDocuments.view
             this.btnCommandesRevuesRecherche.UseVisualStyleBackColor = true;
             this.btnCommandesRevuesRecherche.Click += new System.EventHandler(this.btnCommandesRevuesRecherche_Click);
             // 
+            // tabCD
+            // 
+            this.tabCD.Location = new System.Drawing.Point(4, 22);
+            this.tabCD.Name = "tabCD";
+            this.tabCD.Padding = new System.Windows.Forms.Padding(3);
+            this.tabCD.Size = new System.Drawing.Size(881, 962);
+            this.tabCD.TabIndex = 8;
+            this.tabCD.Text = "CD";
+            this.tabCD.UseVisualStyleBackColor = true;
+            // 
             // FrmMediatek
             // 
             this.AutoScaleDimensions = new System.Drawing.SizeF(6F, 13F);
@@ -4858,5 +4870,6 @@ namespace MediaTekDocuments.view
         private System.Windows.Forms.ComboBox cbxRevuesExemplairesModificationEtat;
         private System.Windows.Forms.Button btnRevuesExemplairesModificationAnnuler;
         private System.Windows.Forms.Button btnRevuesExemplairesModificationValider;
+        private System.Windows.Forms.TabPage tabCD;
     }
 }
